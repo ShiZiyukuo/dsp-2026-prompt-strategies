@@ -1,0 +1,102 @@
+{
+  "v1": {
+    "tag": "v1",
+    "chars": 430,
+    "completion_tokens": 229,
+    "finish_reason": "stop",
+    "elapsed": 55.72,
+    "hit_token_cap": false,
+    "json_parse_error": "no json block"
+  },
+  "v2": {
+    "tag": "v2",
+    "chars": 343,
+    "completion_tokens": 236,
+    "finish_reason": "stop",
+    "elapsed": 90.06,
+    "hit_token_cap": false,
+    "json_parse_error": "no json block"
+  },
+  "v3": {
+    "tag": "v3",
+    "chars": 1199,
+    "completion_tokens": 600,
+    "finish_reason": "stop",
+    "elapsed": 226.81,
+    "hit_token_cap": true,
+    "json_parse_error": null,
+    "todo_count": 5,
+    "field_present": {
+      "id": 0,
+      "task": 5,
+      "owner": 5,
+      "due": 5,
+      "priority": 5,
+      "source_topic": 5,
+      "evidence": 0
+    },
+    "decisions": 0,
+    "task_values": [
+      "待办事项",
+      "待办事项",
+      "待办事项",
+      "待办事项",
+      "待办事项"
+    ],
+    "owners": [
+      "周启",
+      "周启",
+      "周启",
+      "周启",
+      "周启"
+    ],
+    "dues": [
+      "2026-11-26",
+      "待确认日期(具体到年份)",
+      "待确认日期(具体到年份)",
+      "待确认日期(具体到年份)",
+      "待确认日期(具体到年份)"
+    ]
+  },
+  "v3b": {
+    "tag": "v3b",
+    "chars": 1389,
+    "completion_tokens": 600,
+    "finish_reason": "stop",
+    "elapsed": 207.13,
+    "hit_token_cap": true,
+    "json_parse_error": null,
+    "todo_count": 5,
+    "field_present": {
+      "id": 5,
+      "task": 5,
+      "owner": 5,
+      "due": 5,
+      "priority": 5,
+      "source_topic": 5,
+      "evidence": 5
+    },
+    "decisions": 1,
+    "task_values": [
+      "会议记录更新",
+      "时间线问题沟通",
+      "AR 老照片互动装置提案",
+      "开幕与宣传问题",
+      "版权问题协商"
+    ],
+    "owners": [
+      "周启",
+      "林岚",
+      "赵一鸣",
+      "吴桐",
+      "陈默"
+    ],
+    "dues": [
+      "2026-11-26 (周四) 14:00",
+      "待确认",
+      "待确认",
+      "待确认",
+      "待确认"
+    ]
+  }
+}
